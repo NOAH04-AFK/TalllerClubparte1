@@ -3,6 +3,7 @@ package Club;
 import java.util.ArrayList;
 import Club.Socio.Tipo;
 
+
 public class Club {
 
     public final static int MAXIMO_VIP = 3;
